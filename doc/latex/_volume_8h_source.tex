@@ -1,0 +1,49 @@
+\doxysection{Volume.\+h}
+\hypertarget{_volume_8h_source}{}\label{_volume_8h_source}\index{src/Volume.h@{src/Volume.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ VOLUME\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ VOLUME\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Image.h"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{comment}{//\ class\ Volume\ \{}}
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ private:}}
+\DoxyCodeLine{00010\ \textcolor{comment}{//\ \ \ \ \ std::vector<Image>\ slices;}}
+\DoxyCodeLine{00011\ \textcolor{comment}{//\ \ \ \ \ int\ depth;}}
+\DoxyCodeLine{00012\ \textcolor{comment}{//\ \ \ \ \ int\ width,\ height;\ }}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{comment}{//\ public:}}
+\DoxyCodeLine{00015\ \textcolor{comment}{//\ \ \ \ \ Volume();}}
+\DoxyCodeLine{00016\ \textcolor{comment}{//\ \ \ \ \ \string~Volume();}}
+\DoxyCodeLine{00017\ \textcolor{comment}{//\ \ \ \ \ bool\ loadVolume(const\ std::string\&\ directoryPath);\ }}
+\DoxyCodeLine{00018\ \textcolor{comment}{//\ \ \ \ \ //\ bool\ saveVolume(const\ std::string\&\ filePath);}}
+\DoxyCodeLine{00019\ \textcolor{comment}{//\ \ \ \ \ const\ Image\&\ getSlice(int\ index)\ const;}}
+\DoxyCodeLine{00020\ \textcolor{comment}{//\ \ \ \ \ int\ getDepth()\ const\ \{\ return\ depth;\ \}}}
+\DoxyCodeLine{00021\ \textcolor{comment}{//\ \ \ \ \ int\ getWidth()\ const\ \{\ return\ width;\ \}}}
+\DoxyCodeLine{00022\ \textcolor{comment}{//\ \ \ \ \ int\ getHeight()\ const\ \{\ return\ height;\ \}}}
+\DoxyCodeLine{00023\ \textcolor{comment}{//\ \};}}
+\DoxyCodeLine{00024\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_volume}{Volume}}\ \{}
+\DoxyCodeLine{00025\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00026\ \ \ \ \ std::vector<Image>\ slices;}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{int}\ depth;}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{int}\ width,\ height,\ channel;\ }
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{class_volume}{Volume}}();}
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{class_volume}{\string~Volume}}();}
+\DoxyCodeLine{00033\ \ \ \ \ std::vector<unsigned\ char*>\ *slicesData;}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_volume_ab07ae9c73844e2057409692890e8abbb}{loadVolume}}(\textcolor{keyword}{const}\ std::string\&\ directoryPath);\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_volume_a7847ff29a8de5cb7179f45c944092ebb}{saveVolume}}(\textcolor{keyword}{const}\ std::string\&\ directoryPath);}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_volume_a9531beed6568b4f6dd01163344bf13e3}{updateSlices}}(std::vector<unsigned\ char*>\&\ newSlices);}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{class_image}{Image}}\&\ \mbox{\hyperlink{class_volume_a880b6210d90198b9c56495b9d9f94f8c}{getSlice}}(\textcolor{keywordtype}{int}\ index)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{int}\ getDepth()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ depth;\ \}}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{int}\ getWidth()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ width;\ \}}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{int}\ getHeight()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ height;\ \}}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{int}\ getChannel()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ channel;\ \}}
+\DoxyCodeLine{00042\ \};}
+\DoxyCodeLine{00043\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

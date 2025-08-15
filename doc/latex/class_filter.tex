@@ -1,0 +1,363 @@
+\doxysection{Filter Class Reference}
+\hypertarget{class_filter}{}\label{class_filter}\index{Filter@{Filter}}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{class_filter_a53925598ca61f7c65db1df9fda57c99f}{apply\+Edge\+Detection}} (\mbox{\hyperlink{class_image}{Image}} \&image, const std\+::string \&filter\+Type, Padding\+Method padding\+Method)
+\item 
+static void \mbox{\hyperlink{class_filter_aa9971daf22d71cec957bd7090fdb1c18}{apply\+Threshold\+Grayscale}} (\mbox{\hyperlink{class_image}{Image}} \&image, unsigned char threshold\+Value)
+\item 
+static void \mbox{\hyperlink{class_filter_a67d9ded788dde89a5d277332757b35a3}{apply\+Threshold\+HSL}} (\mbox{\hyperlink{class_image}{Image}} \&image, unsigned char threshold\+Value)
+\item 
+static void \mbox{\hyperlink{class_filter_a7242171712b07ec4ccd3334a1eb033c1}{apply\+Threshold\+HSV}} (\mbox{\hyperlink{class_image}{Image}} \&image, unsigned char threshold\+Value)
+\item 
+static void \mbox{\hyperlink{class_filter_a2d612d275ecd5b624da977833b1d031d}{apply\+Blur}} (\mbox{\hyperlink{class_image}{Image}} \&image, const std\+::string \&filter\+Type, int kernel\+Size)
+\item 
+static void \mbox{\hyperlink{class_filter_ad6f78cd7125c585200258a298cafd0ae}{apply\+Multiple\+Filters}} (\mbox{\hyperlink{class_image}{Image}} \&image, const std\+::vector$<$ std\+::string $>$ filters, int kernel\+Size)
+\item 
+static void \mbox{\hyperlink{class_filter_a034d79ee46c4535b6435abd1546f4296}{Adjust\+Brightness}} (\mbox{\hyperlink{class_image}{Image}} \&image, int brightness)
+\item 
+\Hypertarget{class_filter_abcc7a85a6a8e9e953a290a8a62ada8ca}\label{class_filter_abcc7a85a6a8e9e953a290a8a62ada8ca} 
+static void {\bfseries Grayscale} (\mbox{\hyperlink{class_image}{Image}} \&image)
+\item 
+\Hypertarget{class_filter_aa3d87492b1eeca12d3dd984baefd8830}\label{class_filter_aa3d87492b1eeca12d3dd984baefd8830} 
+static void {\bfseries Saltand\+Pepper} (\mbox{\hyperlink{class_image}{Image}} \&image, int percentage)
+\item 
+static void \mbox{\hyperlink{class_filter_a7bd04ee1c849df44d6f7811616d2ccae}{histogram\+Equalization\+Grayscale}} (\mbox{\hyperlink{class_image}{Image}} \&image)
+\item 
+static void \mbox{\hyperlink{class_filter_ac45a1947d2bcb21da4122d7a4ee48d5f}{histogram\+Equalization\+HSL}} (\mbox{\hyperlink{class_image}{Image}} \&image)
+\item 
+static void \mbox{\hyperlink{class_filter_ae5059b7628fb679d1e54946dd2587145}{histogram\+Equalization\+HSV}} (\mbox{\hyperlink{class_image}{Image}} \&image)
+\item 
+static void \mbox{\hyperlink{class_filter_abddeb77c2f1b633d9f8ddd6399b84275}{apply3\+DBlur}} (\mbox{\hyperlink{class_volume}{Volume}} \&volume, const std\+::string \&filter\+Type, int kernel\+Size)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a250726a688800b69d6dcbb6bfc211bd5}{sobel\+Horizontal}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_ac1b5fc7e2d8ae33fb4d49d5d9c47a01b}{sobel\+Vertical}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a48c5c0a54ed5e96d4c67b2a0ed769432}{scharr\+Horizontal}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_af3dd9e4ec5250af3dbe06f0be1c7823c}{scharr\+Vertical}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a2aa5ac89bf7e2a2edd595de0da63dea6}{prewitt\+Horizontal}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a7189820e3d0084d880aea4a4b1f02c78}{prewitt\+Vertical}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a95915563d52945fed2fdaf5944f0924d}{robert\+Horizontal}}
+\item 
+static std\+::vector$<$ std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{class_filter_a5832e759e7a5e31a77254849304e3810}{robert\+Vertical}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_filter_a034d79ee46c4535b6435abd1546f4296}\label{class_filter_a034d79ee46c4535b6435abd1546f4296} 
+\index{Filter@{Filter}!AdjustBrightness@{AdjustBrightness}}
+\index{AdjustBrightness@{AdjustBrightness}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{AdjustBrightness()}{AdjustBrightness()}}
+{\footnotesize\ttfamily void Filter\+::\+Adjust\+Brightness (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{int}]{brightness }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Adjusts the brightness of an image using a specified value or automatically based on the image\textquotesingle{}s average brightness.
+
+This function is a wrapper that calls the {\ttfamily adjust\+\_\+brightness} function, applying the brightness adjustment directly to the image\textquotesingle{}s pixel data. The adjustment can be made either by specifying a desired brightness value or allowing the function to automatically calculate an adjustment value aimed at achieving a neutral brightness level. The automatic adjustment is triggered by not specifying the brightness parameter or setting it to its default value.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image object whose brightness is to be adjusted, modified in place. \\
+\hline
+{\em brightness} & The brightness adjustment value; if not provided or set to its default (-\/256), brightness is adjusted automatically. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_abddeb77c2f1b633d9f8ddd6399b84275}\label{class_filter_abddeb77c2f1b633d9f8ddd6399b84275} 
+\index{Filter@{Filter}!apply3DBlur@{apply3DBlur}}
+\index{apply3DBlur@{apply3DBlur}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{apply3DBlur()}{apply3DBlur()}}
+{\footnotesize\ttfamily void Filter\+::apply3\+DBlur (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{const std\+::string \&}]{filter\+Type,  }\item[{int}]{kernel\+Size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a 3D blur effect to a volumetric dataset using either a median or Gaussian filter.
+
+This function processes a volume, represented by a stack of 2D slices, and applies a specified type of blur filter across the spatial and depth dimensions. It supports "{}\+Median"{} and "{}\+Gaussian"{} blur types, which can help in reducing noise or smoothing the data across both spatial and temporal (or depth) dimensions. The function allocates memory for the output data and updates the volume with the new blurred data after applying the filter. The choice of filter and the kernel size influence the extent of blurring, with larger kernels producing a more pronounced effect.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The volumetric data to be processed, encapsulated in a \doxylink{class_volume}{Volume} class that includes data slices, width, height, depth, and channels. \\
+\hline
+{\em filter\+Type} & A string indicating the type of blur to apply ("{}\+Median"{} or "{}\+Gaussian"{}). \\
+\hline
+{\em kernel\+Size} & The size of the kernel for the blur operation; affects the blur intensity and range. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_a2d612d275ecd5b624da977833b1d031d}\label{class_filter_a2d612d275ecd5b624da977833b1d031d} 
+\index{Filter@{Filter}!applyBlur@{applyBlur}}
+\index{applyBlur@{applyBlur}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyBlur()}{applyBlur()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Blur (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{const std\+::string \&}]{filter\+Type,  }\item[{int}]{kernel\+Size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a specified type of blur to an image.
+
+This function supports three types of blur\+: median ("{}\+Medium"{}), box ("{}\+Box"{}), and Gaussian ("{}\+Gaussian"{}), each using a different method to smooth the image. The function modifies the image in place, applying the chosen blur filter based on the kernel size, which affects the extent of the blurring effect. This is particularly useful for noise reduction, detail smoothing, or preparing the image for further processing steps such as edge detection.
+
+Note\+: There\textquotesingle{}s a typo in "{}\+Medium"{}; it should likely be "{}\+Median"{} for consistency with the naming of the median blur method.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image to be processed, encapsulated in an \doxylink{class_image}{Image} class that includes data, width, height, and channels. \\
+\hline
+{\em filter\+Type} & A string indicating the type of blur to apply ("{}\+Median"{}, "{}\+Box"{}, or "{}\+Gaussian"{}). \\
+\hline
+{\em kernel\+Size} & The size of the kernel to be used for the blur operation; impacts the blur intensity. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_a53925598ca61f7c65db1df9fda57c99f}\label{class_filter_a53925598ca61f7c65db1df9fda57c99f} 
+\index{Filter@{Filter}!applyEdgeDetection@{applyEdgeDetection}}
+\index{applyEdgeDetection@{applyEdgeDetection}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyEdgeDetection()}{applyEdgeDetection()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Edge\+Detection (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{const std\+::string \&}]{filter\+Type,  }\item[{Padding\+Method}]{padding\+Method }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies an edge detection filter to a image using a specified filter type and padding method.
+
+The function first converts the input image to grayscale.\+Then, it applies a specified type of edge detection algorithm by using predefined horizontal and vertical kernels for the Sobel, Scharr, Prewitt, or Roberts filters. The padding method specified is used to handle the edges of the image during the convolution process with the kernels.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & Reference to an \doxylink{class_image}{Image} object that will be processed. The image is modified in place. \\
+\hline
+{\em filter\+Type} & A string specifying the type of edge detection filter to apply. Supported values are "{}\+Sobel"{}, "{}\+Scharr"{}, "{}\+Prewitt"{}, and "{}\+Robert"{}. Each filter type uses a different set of convolution kernels to detect edges. \\
+\hline
+{\em padding\+Method} & An enum value of type Padding\+Method that specifies how to handle border pixels during the convolution process. The padding method can affect the resulting edge detection near the borders of the image. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_ad6f78cd7125c585200258a298cafd0ae}\label{class_filter_ad6f78cd7125c585200258a298cafd0ae} 
+\index{Filter@{Filter}!applyMultipleFilters@{applyMultipleFilters}}
+\index{applyMultipleFilters@{applyMultipleFilters}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyMultipleFilters()}{applyMultipleFilters()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Multiple\+Filters (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{const std\+::vector$<$ std\+::string $>$}]{filters,  }\item[{int}]{kernel\+Size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a sequence of filters to an image.
+
+This function iterates over a list of specified filters and applies them to the input image in order. It supports edge detection filters ("{}\+Sobel"{}, "{}\+Robert"{}, "{}\+Prewitt"{}, "{}\+Scharr"{}) and blur filters ("{}\+Box"{}, "{}\+Medium"{}, "{}\+Gaussian"{}). Edge detection filters are applied with replication padding, and blur filters use the specified kernel size. This allows for complex image processing sequences, such as applying a blur filter to smooth the image before performing edge detection. If an unrecognized filter is encountered, an error message is printed.
+
+Note\+: There\textquotesingle{}s a typo in "{}\+Medium"{}; it should likely be "{}\+Median"{} for consistency with the naming of the median blur method.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image to be processed, modified in place. \\
+\hline
+{\em filters} & A vector of strings indicating the sequence of filters to apply. \\
+\hline
+{\em kernel\+Size} & The size of the kernel for blur operations; does not affect edge detection filters. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_aa9971daf22d71cec957bd7090fdb1c18}\label{class_filter_aa9971daf22d71cec957bd7090fdb1c18} 
+\index{Filter@{Filter}!applyThresholdGrayscale@{applyThresholdGrayscale}}
+\index{applyThresholdGrayscale@{applyThresholdGrayscale}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyThresholdGrayscale()}{applyThresholdGrayscale()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Threshold\+Grayscale (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{unsigned char}]{threshold\+Value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a binary threshold to a grayscale image, converting each pixel to either black or white.
+
+Pixels with a grayscale value below the specified threshold are set to black, while those equal to or above the threshold are set to white. This operation is useful for separating foreground from background, enhancing visibility of objects, or preparing images for binary analysis processes.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The grayscale image to be processed, modified in place. \\
+\hline
+{\em threshold\+Value} & The grayscale threshold value (0-\/255) to determine the cutoff between black and white pixels. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_a67d9ded788dde89a5d277332757b35a3}\label{class_filter_a67d9ded788dde89a5d277332757b35a3} 
+\index{Filter@{Filter}!applyThresholdHSL@{applyThresholdHSL}}
+\index{applyThresholdHSL@{applyThresholdHSL}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyThresholdHSL()}{applyThresholdHSL()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Threshold\+HSL (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{unsigned char}]{threshold\+Value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a lightness threshold to an image in the HSL color space, converting the image into a high-\/contrast, two-\/tone version. Each pixel\textquotesingle{}s lightness is compared to a threshold value\+: pixels with lightness below the threshold are set to black, while those above are set to white. This process involves converting each pixel from RGB to HSL, applying the threshold to the lightness component, and then converting back to RGB. The result is an image that highlights regions of relative lightness and darkness, which can be useful for feature extraction or visual emphasis.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image to be processed, modified in place. \\
+\hline
+{\em threshold\+Value} & The lightness threshold (0-\/255), where lightness below this value is set to black and lightness above is set to white. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_a7242171712b07ec4ccd3334a1eb033c1}\label{class_filter_a7242171712b07ec4ccd3334a1eb033c1} 
+\index{Filter@{Filter}!applyThresholdHSV@{applyThresholdHSV}}
+\index{applyThresholdHSV@{applyThresholdHSV}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{applyThresholdHSV()}{applyThresholdHSV()}}
+{\footnotesize\ttfamily void Filter\+::apply\+Threshold\+HSV (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image,  }\item[{unsigned char}]{threshold\+Value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies a value threshold within the HSV color space to an image, altering it to a two-\/tone version based on the specified threshold. This process compares the value (brightness) component of each pixel to the threshold\+: pixels with a value below the threshold are turned black, and those above are turned white. The operation involves converting RGB to HSV, applying the threshold to the value component, and converting back to RGB. This technique is particularly useful for emphasizing or isolating features based on their brightness, regardless of their color.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image to process, which is modified in place. \\
+\hline
+{\em threshold\+Value} & The brightness threshold (0-\/255), with lower values turning into black and higher into white. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_a7bd04ee1c849df44d6f7811616d2ccae}\label{class_filter_a7bd04ee1c849df44d6f7811616d2ccae} 
+\index{Filter@{Filter}!histogramEqualizationGrayscale@{histogramEqualizationGrayscale}}
+\index{histogramEqualizationGrayscale@{histogramEqualizationGrayscale}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{histogramEqualizationGrayscale()}{histogramEqualizationGrayscale()}}
+{\footnotesize\ttfamily void Filter\+::histogram\+Equalization\+Grayscale (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies histogram equalization to a grayscale image to enhance its contrast.
+
+This function first computes the histogram of the grayscale values in the image. It then calculates the cumulative distribution function (CDF) from the histogram and normalizes it. The normalized CDF is used to map the original grayscale values to new values that spread more evenly across the available range, effectively enhancing the contrast of the image. The process involves converting the color image to grayscale, but it operates directly on the grayscale values for histogram equalization. This technique is particularly useful for images with poor contrast, making details more visible.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image object to be processed, which is modified in place. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_ac45a1947d2bcb21da4122d7a4ee48d5f}\label{class_filter_ac45a1947d2bcb21da4122d7a4ee48d5f} 
+\index{Filter@{Filter}!histogramEqualizationHSL@{histogramEqualizationHSL}}
+\index{histogramEqualizationHSL@{histogramEqualizationHSL}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{histogramEqualizationHSL()}{histogramEqualizationHSL()}}
+{\footnotesize\ttfamily void Filter\+::histogram\+Equalization\+HSL (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies histogram equalization to the lightness channel of an image in the HSL color space to enhance its contrast.
+
+This function converts each pixel from RGB to HSL color space, then performs histogram equalization on the lightness (L) channel. The equalized lightness values are then used to convert the image back to RGB color space. This process improves the contrast of the image by redistributing the lightness values more evenly across the available range, making the image appear clearer and more detailed. This method is beneficial for images with low contrast in their lightness, enhancing the visibility of features and details.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image object to be processed, which is modified in place. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_filter_ae5059b7628fb679d1e54946dd2587145}\label{class_filter_ae5059b7628fb679d1e54946dd2587145} 
+\index{Filter@{Filter}!histogramEqualizationHSV@{histogramEqualizationHSV}}
+\index{histogramEqualizationHSV@{histogramEqualizationHSV}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{histogramEqualizationHSV()}{histogramEqualizationHSV()}}
+{\footnotesize\ttfamily void Filter\+::histogram\+Equalization\+HSV (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_image}{Image}} \&}]{image }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Applies histogram equalization to the value channel of an image in the HSV color space to enhance its contrast.
+
+By converting the image from RGB to HSV, this function specifically targets the value (brightness) component for histogram equalization. After calculating the histogram of the value channel, it applies equalization to redistribute the brightness levels across the image more evenly. This method significantly improves the image\textquotesingle{}s contrast, making details more visible, especially in areas that were previously too dark or too light. The equalized value channel is then combined with the original hue and saturation channels, and the image is converted back to RGB. This technique is particularly effective for images that suffer from poor contrast due to lighting conditions.
+
+
+\begin{DoxyParams}{Parameters}
+{\em image} & The image object to be processed, which is modified in place. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_filter_a2aa5ac89bf7e2a2edd595de0da63dea6}\label{class_filter_a2aa5ac89bf7e2a2edd595de0da63dea6} 
+\index{Filter@{Filter}!prewittHorizontal@{prewittHorizontal}}
+\index{prewittHorizontal@{prewittHorizontal}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{prewittHorizontal}{prewittHorizontal}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::prewitt\+Horizontal\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0,\ 1\},}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0,\ 1\},}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0,\ 1\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_a7189820e3d0084d880aea4a4b1f02c78}\label{class_filter_a7189820e3d0084d880aea4a4b1f02c78} 
+\index{Filter@{Filter}!prewittVertical@{prewittVertical}}
+\index{prewittVertical@{prewittVertical}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{prewittVertical}{prewittVertical}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::prewitt\+Vertical\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ -\/1,\ -\/1\},}
+\DoxyCodeLine{\ \ \ \ \{0,\ 0,\ 0\},}
+\DoxyCodeLine{\ \ \ \ \{1,\ 1,\ 1\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_a95915563d52945fed2fdaf5944f0924d}\label{class_filter_a95915563d52945fed2fdaf5944f0924d} 
+\index{Filter@{Filter}!robertHorizontal@{robertHorizontal}}
+\index{robertHorizontal@{robertHorizontal}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{robertHorizontal}{robertHorizontal}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::robert\+Horizontal\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0\},}
+\DoxyCodeLine{\ \ \ \ \{0,\ 1\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_a5832e759e7a5e31a77254849304e3810}\label{class_filter_a5832e759e7a5e31a77254849304e3810} 
+\index{Filter@{Filter}!robertVertical@{robertVertical}}
+\index{robertVertical@{robertVertical}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{robertVertical}{robertVertical}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::robert\+Vertical\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{0,\ -\/1\},}
+\DoxyCodeLine{\ \ \ \ \{1,\ 0\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_a48c5c0a54ed5e96d4c67b2a0ed769432}\label{class_filter_a48c5c0a54ed5e96d4c67b2a0ed769432} 
+\index{Filter@{Filter}!scharrHorizontal@{scharrHorizontal}}
+\index{scharrHorizontal@{scharrHorizontal}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{scharrHorizontal}{scharrHorizontal}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::scharr\+Horizontal\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{3,\ 0,\ -\/3\},}
+\DoxyCodeLine{\ \ \ \ \{10,\ 0,\ -\/10\},}
+\DoxyCodeLine{\ \ \ \ \{3,\ 0,\ -\/3\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_af3dd9e4ec5250af3dbe06f0be1c7823c}\label{class_filter_af3dd9e4ec5250af3dbe06f0be1c7823c} 
+\index{Filter@{Filter}!scharrVertical@{scharrVertical}}
+\index{scharrVertical@{scharrVertical}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{scharrVertical}{scharrVertical}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::scharr\+Vertical\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{3,\ 10,\ 3\},}
+\DoxyCodeLine{\ \ \ \ \{0,\ 0,\ 0\},}
+\DoxyCodeLine{\ \ \ \ \{-\/3,\ -\/10,\ -\/3\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_a250726a688800b69d6dcbb6bfc211bd5}\label{class_filter_a250726a688800b69d6dcbb6bfc211bd5} 
+\index{Filter@{Filter}!sobelHorizontal@{sobelHorizontal}}
+\index{sobelHorizontal@{sobelHorizontal}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{sobelHorizontal}{sobelHorizontal}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::sobel\+Horizontal\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0,\ 1\},}
+\DoxyCodeLine{\ \ \ \ \{-\/2,\ 0,\ 2\},}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ 0,\ 1\}\}}
+
+\end{DoxyCode}
+\Hypertarget{class_filter_ac1b5fc7e2d8ae33fb4d49d5d9c47a01b}\label{class_filter_ac1b5fc7e2d8ae33fb4d49d5d9c47a01b} 
+\index{Filter@{Filter}!sobelVertical@{sobelVertical}}
+\index{sobelVertical@{sobelVertical}!Filter@{Filter}}
+\doxysubsubsection{\texorpdfstring{sobelVertical}{sobelVertical}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ int $>$ $>$ Filter\+::sobel\+Vertical\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{=\ \{}
+\DoxyCodeLine{\ \ \ \ \{-\/1,\ -\/2,\ -\/1\},}
+\DoxyCodeLine{\ \ \ \ \{0,\ 0,\ 0\},}
+\DoxyCodeLine{\ \ \ \ \{1,\ 2,\ 1\}\}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/Filter.\+h\item 
+src/Filter.\+cpp\end{DoxyCompactItemize}

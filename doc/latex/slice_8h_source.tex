@@ -1,0 +1,19 @@
+\doxysection{slice.\+h}
+\hypertarget{slice_8h_source}{}\label{slice_8h_source}\index{src/slice.h@{src/slice.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SLICE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SLICE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Volume.h"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_slice}{Slice}}\ \{}
+\DoxyCodeLine{00007\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \mbox{\hyperlink{class_slice_a08dd98b4e2ca86adf89bda5b518c412c}{createOrthographicProjection}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ minZ,\ \textcolor{keywordtype}{int}\ maxZ);}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \mbox{\hyperlink{class_slice_a5f9293842ae9660d78388f917259498b}{sliceXZ}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ y);}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \mbox{\hyperlink{class_slice_a16952634b8a51805d2847c68b9064177}{sliceYZ}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ x);}
+\DoxyCodeLine{00011\ \};}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ SLICE\_H}}
+
+\end{DoxyCode}

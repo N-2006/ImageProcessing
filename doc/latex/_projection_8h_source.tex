@@ -1,0 +1,21 @@
+\doxysection{Projection.\+h}
+\hypertarget{_projection_8h_source}{}\label{_projection_8h_source}\index{src/Projection.h@{src/Projection.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ PROJECTION\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ PROJECTION\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Volume.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}Image.h"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_projection}{Projection}}\ \{}
+\DoxyCodeLine{00008\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \mbox{\hyperlink{class_projection_aa38184d6edc1a87fd3aa8d75887714c7}{maximumIntensityProjection}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ zStart\ =\ 1,\ \textcolor{keywordtype}{int}\ zEnd\ =\ -\/1);}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \ \mbox{\hyperlink{class_projection_aea5b79b9749c26838f33e14d4f633495}{minimumIntensityProjection}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ zStart\ =\ 1,\ \textcolor{keywordtype}{int}\ zEnd\ =\ -\/1);}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \ \mbox{\hyperlink{class_projection_a90a0eeeefe67d55ba717e04deb90c976}{averageIntensityProjection}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ zStart\ =\ 1,\ \textcolor{keywordtype}{int}\ zEnd\ =\ -\/1);}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_image}{Image}}\ \mbox{\hyperlink{class_projection_a13cdff0407249fb2a8f1a8d7ebdd5b32}{medianIntensityProjection}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_volume}{Volume}}\&\ volume,\ \textcolor{keywordtype}{int}\ zStart\ =\ 1,\ \textcolor{keywordtype}{int}\ zEnd\ =\ -\/1);\ \textcolor{comment}{//\ New\ method}}
+\DoxyCodeLine{00013\ \};}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ PROJECTION\_H}}
+
+\end{DoxyCode}

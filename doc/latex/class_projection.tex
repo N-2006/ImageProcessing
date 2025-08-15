@@ -1,0 +1,110 @@
+\doxysection{Projection Class Reference}
+\hypertarget{class_projection}{}\label{class_projection}\index{Projection@{Projection}}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_projection_aa38184d6edc1a87fd3aa8d75887714c7}{maximum\+Intensity\+Projection}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int z\+Start=1, int z\+End=-\/1)
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_projection_aea5b79b9749c26838f33e14d4f633495}{minimum\+Intensity\+Projection}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int z\+Start=1, int z\+End=-\/1)
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_projection_a90a0eeeefe67d55ba717e04deb90c976}{average\+Intensity\+Projection}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int z\+Start=1, int z\+End=-\/1)
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_projection_a13cdff0407249fb2a8f1a8d7ebdd5b32}{median\+Intensity\+Projection}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int z\+Start=1, int z\+End=-\/1)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_projection_a90a0eeeefe67d55ba717e04deb90c976}\label{class_projection_a90a0eeeefe67d55ba717e04deb90c976} 
+\index{Projection@{Projection}!averageIntensityProjection@{averageIntensityProjection}}
+\index{averageIntensityProjection@{averageIntensityProjection}!Projection@{Projection}}
+\doxysubsubsection{\texorpdfstring{averageIntensityProjection()}{averageIntensityProjection()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Projection\+::average\+Intensity\+Projection (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{z\+Start = {\ttfamily 1},  }\item[{int}]{z\+End = {\ttfamily -\/1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to perform Average Intensity \doxylink{class_projection}{Projection} (AIP) on a given volume along the z-\/axis.
+
+AIP creates a 2D image where each pixel intensity represents the average intensity encountered along the z-\/axis for the corresponding pixel position in the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object representing the 3D data. \\
+\hline
+{\em z\+Start} & Starting index of the z-\/axis for projection. If less than 0, it\textquotesingle{}s set to 0. \\
+\hline
+{\em z\+End} & Ending index of the z-\/axis for projection. If -\/1, it\textquotesingle{}s set to the maximum depth of the volume. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} containing the average intensity projection along the z-\/axis. 
+\end{DoxyReturn}
+\Hypertarget{class_projection_aa38184d6edc1a87fd3aa8d75887714c7}\label{class_projection_aa38184d6edc1a87fd3aa8d75887714c7} 
+\index{Projection@{Projection}!maximumIntensityProjection@{maximumIntensityProjection}}
+\index{maximumIntensityProjection@{maximumIntensityProjection}!Projection@{Projection}}
+\doxysubsubsection{\texorpdfstring{maximumIntensityProjection()}{maximumIntensityProjection()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Projection\+::maximum\+Intensity\+Projection (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{z\+Start = {\ttfamily 1},  }\item[{int}]{z\+End = {\ttfamily -\/1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to perform Maximum Intensity \doxylink{class_projection}{Projection} (MIP) on a given volume along the z-\/axis.
+
+MIP creates a 2D image where each pixel intensity represents the maximum intensity encountered along the z-\/axis for the corresponding pixel position in the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object representing the 3D data. \\
+\hline
+{\em z\+Start} & Starting index of the z-\/axis for projection. If less than 0, it\textquotesingle{}s set to 0. \\
+\hline
+{\em z\+End} & Ending index of the z-\/axis for projection. If -\/1, it\textquotesingle{}s set to the maximum depth of the volume. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} containing the maximum intensity projection along the z-\/axis. 
+\end{DoxyReturn}
+\Hypertarget{class_projection_a13cdff0407249fb2a8f1a8d7ebdd5b32}\label{class_projection_a13cdff0407249fb2a8f1a8d7ebdd5b32} 
+\index{Projection@{Projection}!medianIntensityProjection@{medianIntensityProjection}}
+\index{medianIntensityProjection@{medianIntensityProjection}!Projection@{Projection}}
+\doxysubsubsection{\texorpdfstring{medianIntensityProjection()}{medianIntensityProjection()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Projection\+::median\+Intensity\+Projection (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{z\+Start = {\ttfamily 1},  }\item[{int}]{z\+End = {\ttfamily -\/1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to perform Median Intensity \doxylink{class_projection}{Projection} on a given volume along the z-\/axis.
+
+Median Intensity \doxylink{class_projection}{Projection} creates a 2D image where each pixel intensity represents the median intensity encountered along the z-\/axis for the corresponding pixel position in the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object representing the 3D data. \\
+\hline
+{\em z\+Start} & Starting index of the z-\/axis for projection. If less than 0, it\textquotesingle{}s set to 0. \\
+\hline
+{\em z\+End} & Ending index of the z-\/axis for projection. If -\/1, it\textquotesingle{}s set to the maximum depth of the volume. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} containing the median intensity projection along the z-\/axis. 
+\end{DoxyReturn}
+\Hypertarget{class_projection_aea5b79b9749c26838f33e14d4f633495}\label{class_projection_aea5b79b9749c26838f33e14d4f633495} 
+\index{Projection@{Projection}!minimumIntensityProjection@{minimumIntensityProjection}}
+\index{minimumIntensityProjection@{minimumIntensityProjection}!Projection@{Projection}}
+\doxysubsubsection{\texorpdfstring{minimumIntensityProjection()}{minimumIntensityProjection()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Projection\+::minimum\+Intensity\+Projection (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{z\+Start = {\ttfamily 1},  }\item[{int}]{z\+End = {\ttfamily -\/1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to perform Minimum Intensity \doxylink{class_projection}{Projection} (Min\+IP) on a given volume along the z-\/axis.
+
+Min\+IP creates a 2D image where each pixel intensity represents the minimum intensity encountered along the z-\/axis for the corresponding pixel position in the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object representing the 3D data. \\
+\hline
+{\em z\+Start} & Starting index of the z-\/axis for projection. If less than 0, it\textquotesingle{}s set to 0. \\
+\hline
+{\em z\+End} & Ending index of the z-\/axis for projection. If -\/1, it\textquotesingle{}s set to the maximum depth of the volume. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} containing the minimum intensity projection along the z-\/axis. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/Projection.\+h\item 
+src/Projection.\+cpp\end{DoxyCompactItemize}

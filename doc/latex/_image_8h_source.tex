@@ -1,0 +1,49 @@
+\doxysection{Image.\+h}
+\hypertarget{_image_8h_source}{}\label{_image_8h_source}\index{src/Image.h@{src/Image.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ IMAGE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ IMAGE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}stb\_image.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}stb\_image\_write.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_pixel}{Pixel}}}
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ r,\ g,\ b;}
+\DoxyCodeLine{00012\ \};}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_image}{Image}}}
+\DoxyCodeLine{00015\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00017\ \ \ \ \ }
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{int}\ width,\ height,\ channels;}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *data\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{comment}{//\ std::vector<unsigned\ char>\ vecData;}}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}();}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}(\textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h,\ \textcolor{keywordtype}{int}\ ch);}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{class_image}{\string~Image}}();}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_image_ad214090a7845f308742ad255feace8f3}{loadImage}}(\textcolor{keyword}{const}\ std::string\ \&filePath);}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//\ bool\ loadImage2(const\ std::string\&\ filePath);}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_image_a8aeba3c70c51fe302d581da5b6b41376}{saveImage}}(\textcolor{keyword}{const}\ std::string\ \&filePath);}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{comment}{//\ bool\ saveImage2(const\ std::string\&\ filePath);}}
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{struct_pixel}{Pixel}}\ \mbox{\hyperlink{class_image_a7a0163d0d445593105913dc1951bc66a}{getPixel}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_image_ad37f9403f799f6343c0d21cc01e150bd}{setPixel}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y,\ \mbox{\hyperlink{struct_pixel}{Pixel}}\ pixel);}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{int}\ getWidth()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ width;\ \}}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{int}\ getHeight()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ height;\ \}}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{int}\ getChannel()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ channels;\ \}}
+\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_image}{Image}}\ \&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00036\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}\ \&operator=(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_image}{Image}}\ \&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00037\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}(\mbox{\hyperlink{class_image}{Image}}\ \&\&other)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}\ \&operator=(\mbox{\hyperlink{class_image}{Image}}\ \&\&other)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \mbox{\hyperlink{class_image}{Image}}(\textcolor{keywordtype}{int}\ width,\ \textcolor{keywordtype}{int}\ height,\ \mbox{\hyperlink{struct_pixel}{Pixel}}\ defaultColor);}
+\DoxyCodeLine{00041\ \};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,112 @@
+\doxysection{Volume Class Reference}
+\hypertarget{class_volume}{}\label{class_volume}\index{Volume@{Volume}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_volume_ab07ae9c73844e2057409692890e8abbb}{load\+Volume}} (const std\+::string \&directory\+Path)
+\item 
+bool \mbox{\hyperlink{class_volume_a7847ff29a8de5cb7179f45c944092ebb}{save\+Volume}} (const std\+::string \&directory\+Path)
+\item 
+void \mbox{\hyperlink{class_volume_a9531beed6568b4f6dd01163344bf13e3}{update\+Slices}} (std\+::vector$<$ unsigned char \texorpdfstring{$\ast$}{*} $>$ \&new\+Slices)
+\item 
+const \mbox{\hyperlink{class_image}{Image}} \& \mbox{\hyperlink{class_volume_a880b6210d90198b9c56495b9d9f94f8c}{get\+Slice}} (int index) const
+\item 
+\Hypertarget{class_volume_ab082670ea100c39d94fefc77ac83c4d8}\label{class_volume_ab082670ea100c39d94fefc77ac83c4d8} 
+int {\bfseries get\+Depth} () const
+\item 
+\Hypertarget{class_volume_a6421ea4fb9b499e51499531dbc6999d5}\label{class_volume_a6421ea4fb9b499e51499531dbc6999d5} 
+int {\bfseries get\+Width} () const
+\item 
+\Hypertarget{class_volume_a33c75b641d988efed2ce4d2568e7269e}\label{class_volume_a33c75b641d988efed2ce4d2568e7269e} 
+int {\bfseries get\+Height} () const
+\item 
+\Hypertarget{class_volume_a20e33d629da4fb9eb280282a8635970d}\label{class_volume_a20e33d629da4fb9eb280282a8635970d} 
+int {\bfseries get\+Channel} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_volume_ad24b9bcdc5453f2070c1f152c13e0d3f}\label{class_volume_ad24b9bcdc5453f2070c1f152c13e0d3f} 
+std\+::vector$<$ unsigned char \texorpdfstring{$\ast$}{*} $>$ \texorpdfstring{$\ast$}{*} {\bfseries slices\+Data}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_volume_a880b6210d90198b9c56495b9d9f94f8c}\label{class_volume_a880b6210d90198b9c56495b9d9f94f8c} 
+\index{Volume@{Volume}!getSlice@{getSlice}}
+\index{getSlice@{getSlice}!Volume@{Volume}}
+\doxysubsubsection{\texorpdfstring{getSlice()}{getSlice()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{class_image}{Image}} \& Volume\+::get\+Slice (\begin{DoxyParamCaption}\item[{int}]{index }\end{DoxyParamCaption}) const}
+
+Function to retrieve a reference to the image slice at the specified index within the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em index} & The index of the slice to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A constant reference to the image slice at the specified index. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::out\+\_\+of\+\_\+range} & if the index is out of bounds. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_volume_ab07ae9c73844e2057409692890e8abbb}\label{class_volume_ab07ae9c73844e2057409692890e8abbb} 
+\index{Volume@{Volume}!loadVolume@{loadVolume}}
+\index{loadVolume@{loadVolume}!Volume@{Volume}}
+\doxysubsubsection{\texorpdfstring{loadVolume()}{loadVolume()}}
+{\footnotesize\ttfamily bool Volume\+::load\+Volume (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{directory\+Path }\end{DoxyParamCaption})}
+
+Function to load a volume by reading image slices from a directory and storing them in memory.
+
+The function loads all regular files from the specified directory, sorts them alphabetically, and then loads each image slice. It populates the volume\textquotesingle{}s width, height, channel, and depth based on the dimensions of the loaded slices.
+
+
+\begin{DoxyParams}{Parameters}
+{\em directory\+Path} & The path to the directory containing the image slices. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the volume loading is successful, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{class_volume_a7847ff29a8de5cb7179f45c944092ebb}\label{class_volume_a7847ff29a8de5cb7179f45c944092ebb} 
+\index{Volume@{Volume}!saveVolume@{saveVolume}}
+\index{saveVolume@{saveVolume}!Volume@{Volume}}
+\doxysubsubsection{\texorpdfstring{saveVolume()}{saveVolume()}}
+{\footnotesize\ttfamily bool Volume\+::save\+Volume (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{directory\+Path }\end{DoxyParamCaption})}
+
+Function to save the volume by writing its image slices to PNG files in a specified directory.
+
+Each slice\textquotesingle{}s data is stored in a separate PNG file with a filename following the pattern "{}blurred\+\_\+i.\+png"{}, where \textquotesingle{}i\textquotesingle{} represents the index of the slice.
+
+
+\begin{DoxyParams}{Parameters}
+{\em directory\+Path} & The path to the directory where the PNG files will be saved. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the volume saving is successful, false otherwise. 
+\end{DoxyReturn}
+\Hypertarget{class_volume_a9531beed6568b4f6dd01163344bf13e3}\label{class_volume_a9531beed6568b4f6dd01163344bf13e3} 
+\index{Volume@{Volume}!updateSlices@{updateSlices}}
+\index{updateSlices@{updateSlices}!Volume@{Volume}}
+\doxysubsubsection{\texorpdfstring{updateSlices()}{updateSlices()}}
+{\footnotesize\ttfamily void Volume\+::update\+Slices (\begin{DoxyParamCaption}\item[{std\+::vector$<$ unsigned char \texorpdfstring{$\ast$}{*} $>$ \&}]{new\+Slices }\end{DoxyParamCaption})}
+
+Function to update the slices of the volume with new data.
+
+Clears existing slice data and transfers ownership of new slice data to the volume.
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+Slices} & A vector containing pointers to the new slice data. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/Volume.\+h\item 
+src/Volume.\+cpp\end{DoxyCompactItemize}

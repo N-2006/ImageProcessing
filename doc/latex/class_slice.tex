@@ -1,0 +1,97 @@
+\doxysection{Slice Class Reference}
+\hypertarget{class_slice}{}\label{class_slice}\index{Slice@{Slice}}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_slice_a08dd98b4e2ca86adf89bda5b518c412c}{create\+Orthographic\+Projection}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int minZ, int maxZ)
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_slice_a5f9293842ae9660d78388f917259498b}{slice\+XZ}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int y)
+\item 
+static \mbox{\hyperlink{class_image}{Image}} \mbox{\hyperlink{class_slice_a16952634b8a51805d2847c68b9064177}{slice\+YZ}} (const \mbox{\hyperlink{class_volume}{Volume}} \&volume, int x)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_slice_a08dd98b4e2ca86adf89bda5b518c412c}\label{class_slice_a08dd98b4e2ca86adf89bda5b518c412c} 
+\index{Slice@{Slice}!createOrthographicProjection@{createOrthographicProjection}}
+\index{createOrthographicProjection@{createOrthographicProjection}!Slice@{Slice}}
+\doxysubsubsection{\texorpdfstring{createOrthographicProjection()}{createOrthographicProjection()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Slice\+::create\+Orthographic\+Projection (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{minZ,  }\item[{int}]{maxZ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to create an orthographic projection by combining slices of a volume along the z-\/axis.
+
+The projection represents the maximum intensity encountered at each pixel position across the specified range of z-\/values.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object containing the 3D data. \\
+\hline
+{\em minZ} & Minimum index of the z-\/axis slice to include in the projection (1-\/indexed). \\
+\hline
+{\em maxZ} & Maximum index of the z-\/axis slice to include in the projection (1-\/indexed). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} representing the orthographic projection with maximum intensity across the specified z-\/range. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if the provided Z range is invalid (e.\+g., out of bounds or minZ \texorpdfstring{$>$}{>} maxZ). \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_slice_a5f9293842ae9660d78388f917259498b}\label{class_slice_a5f9293842ae9660d78388f917259498b} 
+\index{Slice@{Slice}!sliceXZ@{sliceXZ}}
+\index{sliceXZ@{sliceXZ}!Slice@{Slice}}
+\doxysubsubsection{\texorpdfstring{sliceXZ()}{sliceXZ()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Slice\+::slice\+XZ (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to extract an XZ slice from a given volume at a specified Y coordinate.
+
+The slice represents a 2D image of the volume along the XZ plane at the given Y coordinate.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object containing the 3D data. \\
+\hline
+{\em y} & The Y coordinate of the XZ slice to extract (1-\/indexed). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} representing the XZ slice of the volume at the specified Y coordinate. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if the provided Y coordinate is invalid (e.\+g., out of bounds). \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_slice_a16952634b8a51805d2847c68b9064177}\label{class_slice_a16952634b8a51805d2847c68b9064177} 
+\index{Slice@{Slice}!sliceYZ@{sliceYZ}}
+\index{sliceYZ@{sliceYZ}!Slice@{Slice}}
+\doxysubsubsection{\texorpdfstring{sliceYZ()}{sliceYZ()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_image}{Image}} Slice\+::slice\+YZ (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_volume}{Volume}} \&}]{volume,  }\item[{int}]{x }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Function to extract a YZ slice from a given volume at a specified X coordinate.
+
+The slice represents a 2D image of the volume along the YZ plane at the given X coordinate.
+
+
+\begin{DoxyParams}{Parameters}
+{\em volume} & The \doxylink{class_volume}{Volume} object containing the 3D data. \\
+\hline
+{\em x} & The X coordinate of the YZ slice to extract (1-\/indexed). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_image}{Image} representing the YZ slice of the volume at the specified X coordinate. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if the provided X coordinate is invalid (e.\+g., out of bounds). \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/slice.\+h\item 
+src/slice.\+cpp\end{DoxyCompactItemize}

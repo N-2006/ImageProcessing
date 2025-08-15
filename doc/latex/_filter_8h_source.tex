@@ -1,0 +1,75 @@
+\doxysection{Filter.\+h}
+\hypertarget{_filter_8h_source}{}\label{_filter_8h_source}\index{src/Filter.h@{src/Filter.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ FILTER\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ FILTER\_H}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}Volume.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Image.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{enum\ class}\ PaddingMethod}
+\DoxyCodeLine{00009\ \{}
+\DoxyCodeLine{00010\ \ \ \ \ ZERO,}
+\DoxyCodeLine{00011\ \ \ \ \ REPLICATE}
+\DoxyCodeLine{00012\ \};}
+\DoxyCodeLine{00013\ \textcolor{comment}{//\ struct\ Histogram\ \{}}
+\DoxyCodeLine{00014\ \textcolor{comment}{//\ \ \ \ \ std::vector<int>\ histogram;\ //\ Can\ be\ used\ directly\ for\ Grayscale\ or\ combined\ RGB\ histogram}}
+\DoxyCodeLine{00015\ \textcolor{comment}{//\ \};}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_filter}{Filter}}}
+\DoxyCodeLine{00018\ \{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{comment}{//\ Kernel\ declarations}}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ sobelHorizontal;}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ sobelVertical;}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ scharrHorizontal;}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ scharrVertical;}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ prewittHorizontal;}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ prewittVertical;}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ robertHorizontal;}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<std::vector<int>>\ robertVertical;}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a53925598ca61f7c65db1df9fda57c99f}{applyEdgeDetection}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keyword}{const}\ std::string\ \&filterType,\ PaddingMethod\ paddingMethod);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_aa9971daf22d71cec957bd7090fdb1c18}{applyThresholdGrayscale}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ thresholdValue);}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a67d9ded788dde89a5d277332757b35a3}{applyThresholdHSL}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ thresholdValue);}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a7242171712b07ec4ccd3334a1eb033c1}{applyThresholdHSV}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ thresholdValue);}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a2d612d275ecd5b624da977833b1d031d}{applyBlur}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keyword}{const}\ std::string\ \&filterType,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_ad6f78cd7125c585200258a298cafd0ae}{applyMultipleFilters}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keyword}{const}\ std::vector<std::string>\ filters,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a034d79ee46c4535b6435abd1546f4296}{AdjustBrightness}}(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{int}\ brightness);}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ Grayscale(\mbox{\hyperlink{class_image}{Image}}\ \&image);}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ SaltandPepper(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{int}\ percentage);}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{comment}{//\ static\ void\ equaliseHistogram(Image\ \&image);}}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{comment}{//\ New\ histogram\ equalization\ functions}}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_a7bd04ee1c849df44d6f7811616d2ccae}{histogramEqualizationGrayscale}}(\mbox{\hyperlink{class_image}{Image}}\ \&image);}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_ac45a1947d2bcb21da4122d7a4ee48d5f}{histogramEqualizationHSL}}(\mbox{\hyperlink{class_image}{Image}}\ \&image);}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_ae5059b7628fb679d1e54946dd2587145}{histogramEqualizationHSV}}(\mbox{\hyperlink{class_image}{Image}}\ \&image);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_filter_abddeb77c2f1b633d9f8ddd6399b84275}{apply3DBlur}}(\mbox{\hyperlink{class_volume}{Volume}}\ \&volume,\ \textcolor{keyword}{const}\ std::string\ \&filterType,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00048\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{comment}{//\ Histogram\ histogram;}}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{comment}{//\ static\ void\ RGBtoHSV2(unsigned\ char\ rChar,\ unsigned\ char\ gChar,\ unsigned\ char\ bChar,\ float\ \&h,\ float\ \&s,\ float\ \&v);}}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{comment}{//\ static\ void\ HSVtoRGB2(float\ h,\ float\ s,\ float\ v,\ float\ \&r,\ float\ \&g,\ float\ \&b);}}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{comment}{//\ void\ equaliseValueChannel(std::vector<float>\&\ valueChannel);}}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ convertToGrayscale(\mbox{\hyperlink{class_image}{Image}}\ \&image);}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{struct_pixel}{Pixel}}\ getPaddedPixel(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y,\ PaddingMethod\ paddingMethod);}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ applyFilter(\mbox{\hyperlink{class_image}{Image}}\ \&image,\ \textcolor{keyword}{const}\ std::vector<std::vector<int>>\ \&horizontalKernel,\ \textcolor{keyword}{const}\ std::vector<std::vector<int>>\ \&verticalKernel,\ PaddingMethod\ paddingMethod);}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ rgbToGrayscale(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_pixel}{Pixel}}\ \&pixel);}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ RGBtoHSL(\textcolor{keywordtype}{float}\ fR,\ \textcolor{keywordtype}{float}\ fG,\ \textcolor{keywordtype}{float}\ fB,\ \textcolor{keywordtype}{float}\ \&fH,\ \textcolor{keywordtype}{float}\ \&fS,\ \textcolor{keywordtype}{float}\ \&fL);}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ HSLtoRGB(\textcolor{keywordtype}{float}\ fH,\ \textcolor{keywordtype}{float}\ fS,\ \textcolor{keywordtype}{float}\ fL,\ \textcolor{keywordtype}{float}\ \&fR,\ \textcolor{keywordtype}{float}\ \&fG,\ \textcolor{keywordtype}{float}\ \&fB);}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ RGBtoHSV(\textcolor{keywordtype}{float}\ fR,\ \textcolor{keywordtype}{float}\ fG,\ \textcolor{keywordtype}{float}\ fB,\ \textcolor{keywordtype}{float}\ \&fH,\ \textcolor{keywordtype}{float}\ \&fS,\ \textcolor{keywordtype}{float}\ \&fV);}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ HSVtoRGB(\textcolor{keywordtype}{float}\ fH,\ \textcolor{keywordtype}{float}\ fS,\ \textcolor{keywordtype}{float}\ fV,\ \textcolor{keywordtype}{float}\ \&fR,\ \textcolor{keywordtype}{float}\ \&fG,\ \textcolor{keywordtype}{float}\ \&fB);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ median\_blur(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *src,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *dst,\ \textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h,\ \textcolor{keywordtype}{int}\ c,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ box\_blur(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *src,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *dst,\ \textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h,\ \textcolor{keywordtype}{int}\ c,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ applyGaussianKernel(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *src,\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}\ *dst,\ \textcolor{keywordtype}{int}\ w,\ \textcolor{keywordtype}{int}\ h,\ \textcolor{keywordtype}{int}\ c,\ \textcolor{keywordtype}{int}\ kernelSize);}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ FILTER\_H}}
+
+\end{DoxyCode}
